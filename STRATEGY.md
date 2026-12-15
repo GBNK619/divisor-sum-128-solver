@@ -51,3 +51,5 @@ most of the 0.75 s unused. I/O is a single read per file, whitespace-split
 parsing, and one joined write per output file, processing every `*.in` in
 sorted name order from `MAKEFUN_INPUT_DIR` (default `/input`) to the matching
 `<id>.out` in `MAKEFUN_OUTPUT_DIR` (default `/output`).
+
+Validation: grade-local 4/4 cases, p2-full output byte-identical to reference.
